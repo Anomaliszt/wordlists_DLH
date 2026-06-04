@@ -13,7 +13,7 @@ echo "<IP> academy.htb" | sudo tee -a /etc/hosts
 ## REQUIREMENTS
 
 ### TEAMWORK
-- You will work in groups of 5.
+- You will work in groups.
 - Everyone has to understand what is happening.
 - The ones who understand must explain to those who don’t.
 - This is a peer learning exercise: make sure no one is left behind and help each other.
